@@ -33,7 +33,6 @@ I enjoy taking AI solutions from concept to deployment by combining data science
 Enterprise AI assistant built using LangGraph that coordinates multiple specialized AI agents for customer support, billing, payment history, policy information, and human escalation workflows.
 
 **Tech Stack**
-
 LangGraph • OpenAI • ChromaDB • SQLite • Agentic AI
 
 ---
