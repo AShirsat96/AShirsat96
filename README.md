@@ -120,11 +120,9 @@ MS SQL Server • MySQL • Oracle • Vector DBs • Tableau • Power BI
 # Connect with Me
 
 🌐 **Portfolio**
-
 https://aniketdshirsat.com
 
 💼 **LinkedIn**
-
 https://www.linkedin.com/in/aniketshirsatsg/
 
 
