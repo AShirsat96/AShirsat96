@@ -8,9 +8,9 @@
 
 ## Applied Data Scientist & AI Engineer | B2B SaaS & Enterprise AI
 
-I am a Singapore-based **Data Scientist and AI Practitioner** passionate about building intelligent AI systems that solve real-world business problems.
+Singapore-based Data Scientist and AI Engineer with 3+ years of commercial analytics, consulting, and production GenAI delivery across B2B maritime SaaS, supply chain, and financial services. 
 
-My work spans **Generative AI, Agentic AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Machine Learning, Cloud AI, Document Intelligence, Predictive Analytics, and Enterprise AI Applications**.
+Focused on building multi-tenant LLM/RAG systems, automated document intelligence pipelines, and predictive ML solutions on AWS and GCP.
 
 I enjoy taking AI solutions from concept to deployment by combining data science, software engineering, and cloud technologies to build practical, production-ready AI systems.
 
@@ -18,17 +18,13 @@ I enjoy taking AI solutions from concept to deployment by combining data science
 
 # About Me
 
-- 🇸🇬 Singapore Citizen
-- 🎓 M.S. Applied Data Science, Indiana University Indianapolis (4.0/4.0 GPA)
-- 🎓 M.S. Management (Finance), Singapore Management University
-- 💼 AI & Data Science Consultant (Product & Enterprise AI) at Nautarex Systems (B2B Maritime SaaS)
+-  **Singapore Citizen**
+-  💼 **AI & Data Science Consultant (Product & Enterprise AI)** at Nautarex Systems *(B2B Maritime Enterprise SaaS)* | Formerly Data Analyst at **Capgemini Singapore**
+-  🎓 **M.S. Applied Data Science** (Indiana University, 4.0/4.0 GPA) & **M.S. Management – Finance** (SMU)
 - 🌱 Currently exploring Agentic AI, Enterprise AI, Multi-Agent Systems, and Production AI Applications
 - 💬 Interested in Applied AI, Machine Learning, Cloud AI, and Enterprise AI Solutions
   
-
 ---
-
-**Note on Proprietary Production Work:** Production source code for commercial B2B maritime SaaS systems (Bunker Delivery Note extraction, multi-tenant RAG support, and fleet fuel optimization) is proprietary and maintained in private enterprise repositories. The pinned repositories below showcase generalized, open-source implementations of the exact same architectures using synthetic datasets.
 
 # Featured Projects
 
@@ -82,53 +78,29 @@ PyTorch • Hugging Face Transformers • Wav2Vec2 • Audio AI
 
 ---
 
-# Technical Skills
+# Core Stack
 
-## Programming Languages
+## AI & LLMs
 
-Python • SQL • R • Flutter
-
----
-
-## AI & Generative AI
-
-OpenAI API • LangGraph • LangChain • LlamaIndex • Ollama • Prompt Engineering • Agentic AI • Retrieval-Augmented Generation (RAG)
+Vertex AI (Gemini) • OpenAI API • LangChain • LangGraph • LlamaIndex • RAG • FAISS • Document AI
 
 ---
 
-## Machine Learning & Deep Learning
+## ML & Data Science
 
-PyTorch • TensorFlow • Scikit-learn • XGBoost • Hugging Face Transformers
-
----
-
-## Cloud & AI Platforms
-
-AWS (Textract, SageMaker, Lambda, Rekognition, SES)
-
-Google Cloud (Vertex AI, Gemini)
-
-Microsoft Azure
+ Python  • PySpark • SQL • R • Scikit-learn • PyTorch • TensorFlow • XGBoost • NLP
 
 ---
 
-## Data Science & Visualization
+## Cloud & MLOps
 
-Pandas • NumPy • Plotly • Tableau • Power BI
+AWS (S3, Textract, SageMaker, Bedrock, Lambda) • GCP • Azure Databricks • FastAPI • Streamlit • Git
 
 ---
 
-# Current Interests
+## Databases & BI
 
-- Agentic AI
-- Enterprise AI Systems
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Multi-Agent Systems
-- Document Intelligence
-- Machine Learning
-- Cloud AI
-- AI for Business Applications
+MS SQL Server • MySQL • Oracle • Vector DBs • Tableau • Power BI
 
 ---
 
@@ -155,9 +127,5 @@ https://aniketdshirsat.com
 💼 **LinkedIn**
 
 https://www.linkedin.com/in/aniketshirsatsg/
-
-📧 **Email**
-
-aniketdshirsat@hotmail.com
 
 
