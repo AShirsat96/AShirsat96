@@ -24,8 +24,9 @@ I enjoy taking AI solutions from concept to deployment by combining data science
 - 💼 AI & Data Science Consultant (Product & Enterprise AI) at Nautarex Systems (B2B Maritime SaaS)
 - 🌱 Currently exploring Agentic AI, Enterprise AI, Multi-Agent Systems, and Production AI Applications
 - 💬 Interested in Applied AI, Machine Learning, Cloud AI, and Enterprise AI Solutions
-
+  
 Note on Proprietary Production Work: Production source code for commercial B2B maritime SaaS systems (Bunker Delivery Note extraction, multi-tenant RAG support, and fleet fuel optimization) is proprietary and maintained in private enterprise repositories. The pinned repositories below showcase generalized, open-source implementations of the exact same architectures using synthetic datasets.
+
 ---
 
 # Featured Projects
