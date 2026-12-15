@@ -1,18 +1,14 @@
 # Hi, I'm Aniket Shirsat 👋
 
-![Python](https://img.shields.io/badge/Python-Expert-blue)
-![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
-![Machine Learning](https://img.shields.io/badge/Machine-Learning-success)
-![Generative AI](https://img.shields.io/badge/Generative-AI-purple)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-red)
+![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=flat&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat&logo=amazon-aws&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-005571?style=flat)
+![Generative AI](https://img.shields.io/badge/Generative-AI-8A2BE2?style=flat)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-E34F26?style=flat)
 
 ## Applied Data Scientist & AI Engineer | B2B SaaS & Enterprise AI
 
-Singapore-based Data Scientist and AI Engineer with 3+ years of commercial analytics, consulting, and production GenAI delivery across B2B maritime SaaS, supply chain, and financial services. 
-
-Focused on building multi-tenant LLM/RAG systems, automated document intelligence pipelines, and predictive ML solutions on AWS and GCP.
-
-I enjoy taking AI solutions from concept to deployment by combining data science, software engineering, and cloud technologies to build practical, production-ready AI systems.
+Singapore-based Data Scientist and AI Engineer with 3+ years of commercial analytics, consulting, and production GenAI delivery across B2B maritime SaaS, supply chain, and financial services. Focused on building multi-tenant LLM/RAG systems, automated document intelligence pipelines, and predictive ML solutions on AWS and GCP.
 
 ---
 
