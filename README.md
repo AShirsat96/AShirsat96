@@ -18,11 +18,10 @@ I enjoy taking AI solutions from concept to deployment by combining data science
 
 # About Me
 
--  **Singapore Citizen**
--  💼 **AI & Data Science Consultant (Product & Enterprise AI)** at Nautarex Systems *(B2B Maritime Enterprise SaaS)* | Formerly Data Analyst at **Capgemini Singapore**
--  🎓 **M.S. Applied Data Science** (Indiana University, 4.0/4.0 GPA) & **M.S. Management – Finance** (SMU)
-- 🌱 Currently exploring Agentic AI, Enterprise AI, Multi-Agent Systems, and Production AI Applications
-- 💬 Interested in Applied AI, Machine Learning, Cloud AI, and Enterprise AI Solutions
+* 🇸🇬 **Singapore Citizen**
+* 💼 **AI & Data Science Consultant (Product & Enterprise AI)** at Nautarex Systems *(B2B Maritime Enterprise SaaS)* | Formerly Data Analyst at **Capgemini Singapore**
+* 🎓 **M.S. Applied Data Science** (Indiana University, 4.0/4.0 GPA) & **M.S. Management – Finance** (SMU)
+
   
 ---
 
