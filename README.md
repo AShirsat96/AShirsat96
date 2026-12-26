@@ -6,7 +6,7 @@
 ![Generative AI](https://img.shields.io/badge/Generative-AI-8A2BE2?style=flat)
 ![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-E34F26?style=flat)
 
-## Applied Data Scientist & AI Engineer | B2B SaaS & Enterprise AI
+## Applied Data Scientist & Enterprise AI Engineer | Agentic AI, RAG, Text-to-SQL & Multimodal Document AI | B2B SaaS & Enterprise AI
 
 Singapore-based Data Scientist and AI Engineer with 3+ years of commercial analytics, consulting, and production GenAI delivery across B2B maritime SaaS, supply chain, and financial services. Focused on building multi-tenant LLM/RAG systems, automated document intelligence pipelines, and predictive ML solutions on AWS and GCP.
 
@@ -21,10 +21,11 @@ Singapore-based Data Scientist and AI Engineer with 3+ years of commercial analy
 ---
 
 # Core Stack
-* **AI & LLMs:** Vertex AI (Gemini), OpenAI API, LangChain, LangGraph, LlamaIndex, RAG, FAISS, Document AI
+* **AI & LLMs:** Vertex AI (Gemini) → Google Vertex AI (Gemini), Google Vertex AI Embeddings, OpenAI API, LangChain, LangGraph, LlamaIndex, RAG, Vector DBs → Vector Indexing & Similarity Search (FAISS) , Document AI, Hybrid Search & RRF, Dynamic Text-to-SQL
 * **ML & Data Science:** Python, PySpark, SQL, R, Scikit-learn, PyTorch, TensorFlow, XGBoost, NLP
 * **Cloud & MLOps:** AWS (S3, Textract, SageMaker, Bedrock, Lambda), GCP, Azure Databricks, FastAPI, Streamlit, Git
 * **Databases & BI:** MS SQL Server, MySQL, Oracle, Vector DBs, Tableau, Power BI
+* **Architecture & Governance:** Multi-Tenant SaaS (Database-per-Tenant Isolation), Identity-Driven Routing, RBAC, Enterprise AI Governance
 
 ---
 
